@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:55:11.180Z",
+  "generatedAt": "2026-12-15T07:40:38.589Z",
   "joinedYear": 2022,
   "config": {
     "username": "GenissonEmilio",
@@ -17,28 +17,28 @@
   "stats": {
     "contributions": 1482,
     "commits": 809,
-    "prs": 95,
+    "prs": 97,
     "issues": 44,
     "reviews": 1,
     "repositories": 55,
-    "stars": 156,
+    "stars": 157,
     "forks": 8,
     "followers": 47
   },
   "lifetime": {
     "commits": 1414,
-    "prs": 188,
+    "prs": 190,
     "issues": 47,
     "reviews": 1
   },
   "progression": {
-    "xp": 22390,
-    "earned": 22390,
+    "xp": 22470,
+    "earned": 22470,
     "level": 15,
     "floor": 19600,
     "ceiling": 22500,
-    "remaining": 110,
-    "progress": 0.9620689655172414,
+    "remaining": 30,
+    "progress": 0.9896551724137931,
     "rank": {
       "level": 10,
       "code": "C",
@@ -51,13 +51,9 @@
     }
   },
   "activity": {
-    "current": 7,
+    "current": 8,
     "best": 28,
     "recent": [
-      {
-        "date": "2026-08-25",
-        "count": 0
-      },
       {
         "date": "2026-08-26",
         "count": 0
@@ -500,18 +496,18 @@
       },
       {
         "date": "2026-12-14",
+        "count": 2
+      },
+      {
+        "date": "2026-12-15",
         "count": 0
       }
     ],
     "activeDays": 166,
-    "last30": 428,
-    "last7": 103
+    "last30": 430,
+    "last7": 92
   },
   "calendar": [
-    {
-      "date": "2025-12-14",
-      "contributionCount": 2
-    },
     {
       "date": "2025-12-15",
       "contributionCount": 0
@@ -1970,6 +1966,10 @@
     },
     {
       "date": "2026-12-14",
+      "contributionCount": 2
+    },
+    {
+      "date": "2026-12-15",
       "contributionCount": 0
     }
   ],
@@ -1977,240 +1977,240 @@
     {
       "name": "C++",
       "color": "#f34b7d",
-      "bytes": 131088235,
+      "bytes": 131120702,
       "repositories": 15,
-      "percent": 59.346804314232585
+      "percent": 59.346370307482566
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 34708652,
+      "bytes": 34730954,
       "repositories": 25,
-      "percent": 15.71344353102929
+      "percent": 15.71953189524674
     },
     {
       "name": "C",
       "color": "#555555",
       "bytes": 33864825,
       "repositories": 10,
-      "percent": 15.331422704796745
+      "percent": 15.327514375633022
     },
     {
       "name": "C#",
       "color": "#7355dd",
       "bytes": 12113114,
       "repositories": 5,
-      "percent": 5.4838987357941855
+      "percent": 5.482500764987908
     },
     {
       "name": "CMake",
       "color": "#DA3434",
       "bytes": 3623990,
       "repositories": 14,
-      "percent": 1.6406676416593429
+      "percent": 1.64024939807456
     },
     {
       "name": "Java",
       "color": "#b07219",
       "bytes": 1674709,
       "repositories": 15,
-      "percent": 0.7581811388816405
+      "percent": 0.757987861224796
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 505790,
       "repositories": 24,
-      "percent": 0.2289833267958463
+      "percent": 0.2289249537256261
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "bytes": 482302,
       "repositories": 12,
-      "percent": 0.2183497429373658
+      "percent": 0.218294080610089
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 469923,
       "repositories": 13,
-      "percent": 0.21274547119928128
+      "percent": 0.21269123752863323
     },
     {
       "name": "Lua",
       "color": "#000080",
       "bytes": 442398,
       "repositories": 1,
-      "percent": 0.2002842401151245
+      "percent": 0.20023318309636318
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "bytes": 393590,
       "repositories": 15,
-      "percent": 0.17818768183154501
+      "percent": 0.1781422577292338
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "bytes": 319980,
       "repositories": 18,
-      "percent": 0.14486266021102612
+      "percent": 0.1448257314164492
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
       "bytes": 265704,
       "repositories": 3,
-      "percent": 0.12029060650262668
+      "percent": 0.12025994168471847
     },
     {
       "name": "CSS",
       "color": "#663399",
       "bytes": 233194,
       "repositories": 23,
-      "percent": 0.10557254573801496
+      "percent": 0.10554563288932886
     },
     {
       "name": "Objective-C++",
       "color": "#6866fb",
-      "bytes": 149630,
+      "bytes": 151033,
       "repositories": 2,
-      "percent": 0.06774110834232089
+      "percent": 0.0683588495937889
     },
     {
       "name": "Blade",
       "color": "#f7523f",
       "bytes": 120376,
       "repositories": 1,
-      "percent": 0.054497117274712424
+      "percent": 0.05448322471712759
     },
     {
       "name": "HLSL",
       "color": "#aace60",
       "bytes": 82456,
       "repositories": 2,
-      "percent": 0.037329819083568874
+      "percent": 0.0373203028616624
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
       "bytes": 81495,
       "repositories": 1,
-      "percent": 0.036894751215380876
+      "percent": 0.03688534590219241
     },
     {
       "name": "Batchfile",
       "color": "#C1F12E",
       "bytes": 78901,
       "repositories": 7,
-      "percent": 0.03572038487814917
+      "percent": 0.03571127893771254
     },
     {
       "name": "GLSL",
       "color": "#5686a5",
-      "bytes": 38231,
+      "bytes": 38382,
       "repositories": 3,
-      "percent": 0.01730809538886099
+      "percent": 0.01737202707427387
     },
     {
       "name": "WGSL",
       "color": "#1a5e9a",
       "bytes": 34973,
       "repositories": 1,
-      "percent": 0.0158331202436409
+      "percent": 0.01582908402033714
     },
     {
       "name": "Pawn",
       "color": "#dbb284",
       "bytes": 23344,
       "repositories": 2,
-      "percent": 0.010568391586868535
+      "percent": 0.010565697462921401
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
       "bytes": 20620,
       "repositories": 1,
-      "percent": 0.009335171115542718
+      "percent": 0.009332791367607922
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
       "bytes": 17678,
       "repositories": 11,
-      "percent": 0.00800325678858216
+      "percent": 0.008001216575973464
     },
     {
       "name": "Linker Script",
       "color": "#9b8afb",
       "bytes": 14671,
       "repositories": 2,
-      "percent": 0.006641915394574549
+      "percent": 0.006640222218922203
     },
     {
       "name": "Makefile",
       "color": "#427819",
       "bytes": 11763,
       "repositories": 1,
-      "percent": 0.005325393687300145
+      "percent": 0.0053240361230442275
     },
     {
       "name": "NASL",
       "color": "#9b8afb",
       "bytes": 9534,
       "repositories": 2,
-      "percent": 0.004316271649640362
+      "percent": 0.0043151713335971825
     },
     {
       "name": "Inno Setup",
       "color": "#264b99",
       "bytes": 4819,
       "repositories": 1,
-      "percent": 0.002181677478457825
+      "percent": 0.0021811213191320353
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 4211,
       "repositories": 1,
-      "percent": 0.0019064212205407555
+      "percent": 0.0019059352303102304
     },
     {
       "name": "BitBake",
       "color": "#00bce4",
       "bytes": 2625,
       "repositories": 1,
-      "percent": 0.0011884007845926105
+      "percent": 0.0011880978341401935
     },
     {
       "name": "Swift",
       "color": "#F05138",
       "bytes": 2036,
       "repositories": 1,
-      "percent": 0.0009217462847354497
+      "percent": 0.0009215113105940701
     },
     {
       "name": "GDScript",
       "color": "#355570",
       "bytes": 1148,
       "repositories": 1,
-      "percent": 0.000519727276461835
+      "percent": 0.0005195947861306447
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "bytes": 123,
       "repositories": 1,
-      "percent": 0.00005568506533519662
+      "percent": 0.00005567086994256907
     },
     {
       "name": "Objective-C",
       "color": "#438eff",
       "bytes": 38,
       "repositories": 1,
-      "percent": 0.00001720351611981684
+      "percent": 0.0000171991305513628
     }
   ],
   "achievements": [
@@ -2245,7 +2245,7 @@
       "id": "collaborator",
       "title": "Co-op mode",
       "description": "10 pull requests na jornada",
-      "value": 188,
+      "value": 190,
       "target": 10,
       "icon": "merge",
       "unlockedAt": "2026-10-31"
@@ -2263,7 +2263,7 @@
       "id": "starlight",
       "title": "Starlight",
       "description": "25 estrelas recebidas",
-      "value": 156,
+      "value": 157,
       "target": 25,
       "icon": "star",
       "unlockedAt": "2026-10-31"
@@ -2272,9 +2272,9 @@
   "quests": [
     {
       "title": "Próximo nível",
-      "value": 2790,
+      "value": 2870,
       "target": 2900,
-      "detail": "110 XP para o nível 16"
+      "detail": "30 XP para o nível 16"
     },
     {
       "title": "Construa o próximo mundo",
@@ -2284,7 +2284,7 @@
     },
     {
       "title": "A comunidade reconhece",
-      "value": 156,
+      "value": 157,
       "target": 200,
       "detail": "Estrelas recebidas nos seus projetos"
     }
