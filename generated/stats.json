@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:14:54.523Z",
+  "generatedAt": "2026-12-19T15:28:21.937Z",
   "joinedYear": 2022,
   "config": {
     "username": "GenissonEmilio",
@@ -15,30 +15,30 @@
     "repository": "GenissonEmilio/github_stats"
   },
   "stats": {
-    "contributions": 1521,
+    "contributions": 1522,
     "commits": 827,
-    "prs": 108,
+    "prs": 109,
     "issues": 44,
     "reviews": 1,
     "repositories": 55,
-    "stars": 146,
+    "stars": 148,
     "forks": 9,
     "followers": 47
   },
   "lifetime": {
     "commits": 1432,
-    "prs": 201,
+    "prs": 202,
     "issues": 47,
     "reviews": 1
   },
   "progression": {
-    "xp": 23090,
-    "earned": 23090,
+    "xp": 23130,
+    "earned": 23130,
     "level": 16,
     "floor": 22500,
     "ceiling": 25600,
-    "remaining": 2510,
-    "progress": 0.19032258064516128,
+    "remaining": 2470,
+    "progress": 0.2032258064516129,
     "rank": {
       "level": 10,
       "code": "C",
@@ -54,10 +54,6 @@
     "current": 12,
     "best": 28,
     "recent": [
-      {
-        "date": "2026-08-29",
-        "count": 0
-      },
       {
         "date": "2026-08-30",
         "count": 0
@@ -500,18 +496,18 @@
       },
       {
         "date": "2026-12-18",
-        "count": 4
+        "count": 5
+      },
+      {
+        "date": "2026-12-19",
+        "count": 0
       }
     ],
     "activeDays": 169,
-    "last30": 428,
-    "last7": 99
+    "last30": 417,
+    "last7": 64
   },
   "calendar": [
-    {
-      "date": "2025-12-18",
-      "contributionCount": 0
-    },
     {
       "date": "2025-12-19",
       "contributionCount": 7
@@ -1970,7 +1966,11 @@
     },
     {
       "date": "2026-12-18",
-      "contributionCount": 4
+      "contributionCount": 5
+    },
+    {
+      "date": "2026-12-19",
+      "contributionCount": 0
     }
   ],
   "languages": [
@@ -2245,7 +2245,7 @@
       "id": "collaborator",
       "title": "Co-op mode",
       "description": "10 pull requests na jornada",
-      "value": 201,
+      "value": 202,
       "target": 10,
       "icon": "merge",
       "unlockedAt": "2026-10-31"
@@ -2263,7 +2263,7 @@
       "id": "starlight",
       "title": "Starlight",
       "description": "25 estrelas recebidas",
-      "value": 146,
+      "value": 148,
       "target": 25,
       "icon": "star",
       "unlockedAt": "2026-10-31"
@@ -2272,9 +2272,9 @@
   "quests": [
     {
       "title": "Próximo nível",
-      "value": 590,
+      "value": 630,
       "target": 3100,
-      "detail": "2.510 XP para o nível 17"
+      "detail": "2.470 XP para o nível 17"
     },
     {
       "title": "Construa o próximo mundo",
@@ -2284,7 +2284,7 @@
     },
     {
       "title": "A comunidade reconhece",
-      "value": 146,
+      "value": 148,
       "target": 200,
       "detail": "Estrelas recebidas nos seus projetos"
     }
