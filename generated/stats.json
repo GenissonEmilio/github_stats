@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T17:14:32.826Z",
+  "generatedAt": "2026-12-26T16:25:12.080Z",
   "joinedYear": 2022,
   "config": {
     "username": "GenissonEmilio",
@@ -15,15 +15,15 @@
     "repository": "GenissonEmilio/github_stats"
   },
   "stats": {
-    "contributions": 1686,
+    "contributions": 1687,
     "commits": 943,
     "prs": 142,
     "issues": 44,
     "reviews": 1,
     "repositories": 56,
-    "stars": 158,
+    "stars": 157,
     "forks": 9,
-    "followers": 47
+    "followers": 48
   },
   "lifetime": {
     "commits": 1570,
@@ -51,13 +51,9 @@
     }
   },
   "activity": {
-    "current": 18,
+    "current": 19,
     "best": 28,
     "recent": [
-      {
-        "date": "2026-09-05",
-        "count": 0
-      },
       {
         "date": "2026-09-06",
         "count": 0
@@ -500,18 +496,18 @@
       },
       {
         "date": "2026-12-25",
+        "count": 1
+      },
+      {
+        "date": "2026-12-26",
         "count": 0
       }
     ],
-    "activeDays": 171,
-    "last30": 480,
-    "last7": 184
+    "activeDays": 172,
+    "last30": 451,
+    "last7": 156
   },
   "calendar": [
-    {
-      "date": "2025-12-25",
-      "contributionCount": 0
-    },
     {
       "date": "2025-12-26",
       "contributionCount": 5
@@ -1970,6 +1966,10 @@
     },
     {
       "date": "2026-12-25",
+      "contributionCount": 1
+    },
+    {
+      "date": "2026-12-26",
       "contributionCount": 0
     }
   ],
@@ -2263,7 +2263,7 @@
       "id": "starlight",
       "title": "Starlight",
       "description": "25 estrelas recebidas",
-      "value": 158,
+      "value": 157,
       "target": 25,
       "icon": "star",
       "unlockedAt": "2026-10-31"
@@ -2284,7 +2284,7 @@
     },
     {
       "title": "A comunidade reconhece",
-      "value": 158,
+      "value": 157,
       "target": 200,
       "detail": "Estrelas recebidas nos seus projetos"
     }
