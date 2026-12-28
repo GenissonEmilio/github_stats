@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:58:14.886Z",
+  "generatedAt": "2026-12-28T20:49:32.592Z",
   "joinedYear": 2022,
   "config": {
     "username": "GenissonEmilio",
@@ -15,9 +15,9 @@
     "repository": "GenissonEmilio/github_stats"
   },
   "stats": {
-    "contributions": 1700,
-    "commits": 948,
-    "prs": 145,
+    "contributions": 1706,
+    "commits": 949,
+    "prs": 146,
     "issues": 44,
     "reviews": 1,
     "repositories": 56,
@@ -26,19 +26,19 @@
     "followers": 48
   },
   "lifetime": {
-    "commits": 1580,
-    "prs": 239,
+    "commits": 1581,
+    "prs": 240,
     "issues": 47,
     "reviews": 1
   },
   "progression": {
-    "xp": 26090,
-    "earned": 26090,
+    "xp": 26140,
+    "earned": 26140,
     "level": 17,
     "floor": 25600,
     "ceiling": 28900,
-    "remaining": 2810,
-    "progress": 0.1484848484848485,
+    "remaining": 2760,
+    "progress": 0.16363636363636364,
     "rank": {
       "level": 10,
       "code": "C",
@@ -54,10 +54,6 @@
     "current": 21,
     "best": 28,
     "recent": [
-      {
-        "date": "2026-09-07",
-        "count": 0
-      },
       {
         "date": "2026-09-08",
         "count": 0
@@ -500,12 +496,16 @@
       },
       {
         "date": "2026-12-27",
-        "count": 4
+        "count": 11
+      },
+      {
+        "date": "2026-12-28",
+        "count": 0
       }
     ],
     "activeDays": 172,
-    "last30": 454,
-    "last7": 130
+    "last30": 444,
+    "last7": 81
   },
   "calendar": [
     {
@@ -1966,7 +1966,11 @@
     },
     {
       "date": "2026-12-27",
-      "contributionCount": 4
+      "contributionCount": 11
+    },
+    {
+      "date": "2026-12-28",
+      "contributionCount": 0
     }
   ],
   "languages": [
@@ -2214,7 +2218,7 @@
       "id": "first-code",
       "title": "Hello, world",
       "description": "1 commit na jornada",
-      "value": 1580,
+      "value": 1581,
       "target": 1,
       "icon": "code",
       "unlockedAt": "2026-10-31"
@@ -2241,7 +2245,7 @@
       "id": "collaborator",
       "title": "Co-op mode",
       "description": "10 pull requests na jornada",
-      "value": 239,
+      "value": 240,
       "target": 10,
       "icon": "merge",
       "unlockedAt": "2026-10-31"
@@ -2268,9 +2272,9 @@
   "quests": [
     {
       "title": "Próximo nível",
-      "value": 490,
+      "value": 540,
       "target": 3300,
-      "detail": "2.810 XP para o nível 18"
+      "detail": "2.760 XP para o nível 18"
     },
     {
       "title": "Construa o próximo mundo",
