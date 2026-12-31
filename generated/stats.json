@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T17:40:53.533Z",
+  "generatedAt": "2026-12-31T17:54:26.602Z",
   "joinedYear": 2022,
   "config": {
     "username": "GenissonEmilio",
@@ -15,30 +15,30 @@
     "repository": "GenissonEmilio/github_stats"
   },
   "stats": {
-    "contributions": 1752,
-    "commits": 1009,
-    "prs": 179,
+    "contributions": 1750,
+    "commits": 1006,
+    "prs": 180,
     "issues": 119,
     "reviews": 1,
     "repositories": 59,
     "stars": 163,
-    "forks": 9,
+    "forks": 10,
     "followers": 49
   },
   "lifetime": {
     "commits": 1642,
-    "prs": 273,
+    "prs": 274,
     "issues": 122,
     "reviews": 1
   },
   "progression": {
-    "xp": 29195,
-    "earned": 29195,
+    "xp": 29235,
+    "earned": 29235,
     "level": 18,
     "floor": 28900,
     "ceiling": 32400,
-    "remaining": 3205,
-    "progress": 0.08428571428571428,
+    "remaining": 3165,
+    "progress": 0.09571428571428571,
     "rank": {
       "level": 10,
       "code": "C",
@@ -54,10 +54,6 @@
     "current": 2,
     "best": 28,
     "recent": [
-      {
-        "date": "2026-09-10",
-        "count": 0
-      },
       {
         "date": "2026-09-11",
         "count": 0
@@ -500,18 +496,18 @@
       },
       {
         "date": "2026-12-30",
-        "count": 17
+        "count": 18
+      },
+      {
+        "date": "2026-12-31",
+        "count": 0
       }
     ],
-    "activeDays": 173,
-    "last30": 473,
-    "last7": 75
+    "activeDays": 172,
+    "last30": 464,
+    "last7": 74
   },
   "calendar": [
-    {
-      "date": "2025-12-30",
-      "contributionCount": 3
-    },
     {
       "date": "2025-12-31",
       "contributionCount": 1
@@ -1970,7 +1966,11 @@
     },
     {
       "date": "2026-12-30",
-      "contributionCount": 17
+      "contributionCount": 18
+    },
+    {
+      "date": "2026-12-31",
+      "contributionCount": 0
     }
   ],
   "languages": [
@@ -2245,7 +2245,7 @@
       "id": "collaborator",
       "title": "Co-op mode",
       "description": "10 pull requests na jornada",
-      "value": 273,
+      "value": 274,
       "target": 10,
       "icon": "merge",
       "unlockedAt": "2026-10-31"
@@ -2272,9 +2272,9 @@
   "quests": [
     {
       "title": "Próximo nível",
-      "value": 295,
+      "value": 335,
       "target": 3500,
-      "detail": "3.205 XP para o nível 19"
+      "detail": "3.165 XP para o nível 19"
     },
     {
       "title": "Construa o próximo mundo",
